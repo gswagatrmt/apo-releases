@@ -1,9 +1,9 @@
 {
- "version": "8.2.8",
- "package": "https://raw.githubusercontent.com/gswagatrmt/apo-releases/main/zips/auto-performance-optimizer-v8.2.8.zip",
- "sha256": "46a80a728de7c808d7ab09a41a11f797c99b028ef80942c22152a4b18d6c5a8c",
+ "version": "8.3.2",
+ "package": "https://raw.githubusercontent.com/gswagatrmt/apo-releases/main/zips/auto-performance-optimizer-v8.3.2.zip",
+ "sha256": "13f276e424d8878b03a2056b281db09d75da364919da94f2be253f7e019e1a2b",
  "requires": "5.8",
  "requires_php": "7.2",
- "published": "2026-11-27",
- "changelog": "<h4>Version 8.2.8</h4><h4>Improved</h4><ul><li>A cleaner admin look: a more legible typeface (Atkinson Hyperlegible, included with the plugin - nothing is loaded from other sites), calmer colours and flat cards; a card that can remove or reset something is marked on its left edge. The left menu is unchanged.</li></ul><h4>Also in this update (8.2.6 and 8.2.7)</h4><ul><li>Images tab: \"Recompress originals\" now also makes original WebP files smaller in place - same name and address, only when the difference cannot be seen, with a backup and one-click restore. Choose JPEG and / or WebP and a minimum file size; smaller files are skipped without being opened.</li><li>\"Recompress in place\" for a single WebP address now applies the same quality checks, and leaves animated WebP files alone.</li><li>The before / after list shows a single result at its normal size and very small files in bytes.</li><li>Images tab: after any compression you can check the result - four sample images with a before/after slider (the two biggest savings and two at random), and a full per-file list with search, filters and a CSV download.</li><li>The JPEG recompression summary now counts the images it left alone.</li></ul>"
+ "published": "2026-12-09",
+ "changelog": "<h4>Version 8.3.2</h4><h4>Security</h4><ul><li>Hardening from a security review. The page cache now stores pages only for your site's own address and, on an https site, only pages requested over https.</li><li>Visitor measurements (layout reservations, the largest text on a page) must be confirmed before they are used, and can no longer point at elements the page does not have.</li><li>Backups of the generated code now get unguessable names and a deny rule for all web servers; older backups are renamed once and copies of removed builds are deleted.</li><li>On a multisite network only a super admin can change files that every site shares (the generated plugin, the cache drop-in, wp-config.php and .htaccess).</li><li>Updates are refused when the package cannot be checked, or when it does not come from the plugin's own signed source.</li><li>The optional \"inline the hero image\" setting only ever inlines image files.</li><li>Image backups are deleted with their media item; browser compression only replaces real WebP / AVIF files inside the uploads folder.</li><li>No critical CSS or font subsets are built from search, 404 or unknown query pages.</li></ul>"
 }
