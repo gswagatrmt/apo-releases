@@ -1,9 +1,9 @@
 {
- "version": "8.3.2",
- "package": "https://raw.githubusercontent.com/gswagatrmt/apo-releases/main/zips/auto-performance-optimizer-v8.3.2.zip",
- "sha256": "13f276e424d8878b03a2056b281db09d75da364919da94f2be253f7e019e1a2b",
+ "version": "8.4.1",
+ "package": "https://raw.githubusercontent.com/gswagatrmt/apo-releases/main/zips/auto-performance-optimizer-v8.4.1.zip",
+ "sha256": "5bb5d772d1b473311c3c790d2229b763c4a3ff82b64cb4f2b0120b7e58b58ed9",
  "requires": "5.8",
  "requires_php": "7.2",
- "published": "2026-12-09",
- "changelog": "<h4>Version 8.3.2</h4><h4>Security</h4><ul><li>Hardening from a security review. The page cache now stores pages only for your site's own address and, on an https site, only pages requested over https.</li><li>Visitor measurements (layout reservations, the largest text on a page) must be confirmed before they are used, and can no longer point at elements the page does not have.</li><li>Backups of the generated code now get unguessable names and a deny rule for all web servers; older backups are renamed once and copies of removed builds are deleted.</li><li>On a multisite network only a super admin can change files that every site shares (the generated plugin, the cache drop-in, wp-config.php and .htaccess).</li><li>Updates are refused when the package cannot be checked, or when it does not come from the plugin's own signed source.</li><li>The optional \"inline the hero image\" setting only ever inlines image files.</li><li>Image backups are deleted with their media item; browser compression only replaces real WebP / AVIF files inside the uploads folder.</li><li>No critical CSS or font subsets are built from search, 404 or unknown query pages.</li></ul>"
+ "published": "2026-12-18",
+ "changelog": "<h4>Version 8.4.1</h4><h4>Fixed</h4><ul><li><strong>Header jumping on load:</strong> when a header widget's stylesheet is printed at the end of the page (common with an Elementor mega menu in a header built outside the theme builder), the header could first draw unstyled and then snap into place, shifting the whole page. The plugin now also loads a copy of that stylesheet in the page head, so the header appears at its final size from the first paint. Turned on in every mode; it can be switched off under Configure.</li><li><strong>Convert media library:</strong> a format this server cannot make is no longer shown ticked and greyed out at the same time.</li></ul>"
 }
