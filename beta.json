@@ -1,9 +1,9 @@
 {
- "version": "8.4.2",
- "package": "https://raw.githubusercontent.com/gswagatrmt/apo-releases/main/zips/auto-performance-optimizer-v8.4.2.zip",
- "sha256": "72b51ad76ffd58c82c4ca3b95d003e868f3967a7c62cb4ef57c1d2d49dd5703e",
+ "version": "8.4.3",
+ "package": "https://raw.githubusercontent.com/gswagatrmt/apo-releases/main/zips/auto-performance-optimizer-v8.4.3.zip",
+ "sha256": "ca06e6d2ab9b7a482f2e1dd4e3cb25379b54b7ffa81b5ac90347b7d0712604e2",
  "requires": "5.8",
  "requires_php": "7.2",
  "published": "2026-12-23",
- "changelog": "<h4>Version 8.4.2</h4><h4>Fixed</h4><ul><li><strong>Header jumping on pages still being optimised:</strong> on a page whose above-the-fold styles had not been prepared yet, the header's own styles could load after the page content, so the header first drew unstyled and the page jumped. Those styles now load in the page head on every page.</li></ul>"
+ "changelog": "<h4>Version 8.4.3</h4><h4>Improved</h4><ul><li><strong>Faster first paint on large pages (Lab):</strong> on some large Elementor pages the above-the-fold styles were prepared but then refused for their size, because they repeated styles already placed in the page. They are now prepared without that copy, so the theme's stylesheets no longer hold back the first paint. Pages that were already optimized do not change. New setting: \"Critical CSS on large pages\".</li></ul>"
 }
