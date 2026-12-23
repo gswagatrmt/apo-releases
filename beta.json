@@ -1,9 +1,9 @@
 {
- "version": "8.4.1",
- "package": "https://raw.githubusercontent.com/gswagatrmt/apo-releases/main/zips/auto-performance-optimizer-v8.4.1.zip",
- "sha256": "5bb5d772d1b473311c3c790d2229b763c4a3ff82b64cb4f2b0120b7e58b58ed9",
+ "version": "8.4.2",
+ "package": "https://raw.githubusercontent.com/gswagatrmt/apo-releases/main/zips/auto-performance-optimizer-v8.4.2.zip",
+ "sha256": "72b51ad76ffd58c82c4ca3b95d003e868f3967a7c62cb4ef57c1d2d49dd5703e",
  "requires": "5.8",
  "requires_php": "7.2",
- "published": "2026-12-18",
- "changelog": "<h4>Version 8.4.1</h4><h4>Fixed</h4><ul><li><strong>Header jumping on load:</strong> when a header widget's stylesheet is printed at the end of the page (common with an Elementor mega menu in a header built outside the theme builder), the header could first draw unstyled and then snap into place, shifting the whole page. The plugin now also loads a copy of that stylesheet in the page head, so the header appears at its final size from the first paint. Turned on in every mode; it can be switched off under Configure.</li><li><strong>Convert media library:</strong> a format this server cannot make is no longer shown ticked and greyed out at the same time.</li></ul>"
+ "published": "2026-12-23",
+ "changelog": "<h4>Version 8.4.2</h4><h4>Fixed</h4><ul><li><strong>Header jumping on pages still being optimised:</strong> on a page whose above-the-fold styles had not been prepared yet, the header's own styles could load after the page content, so the header first drew unstyled and the page jumped. Those styles now load in the page head on every page.</li></ul>"
 }
