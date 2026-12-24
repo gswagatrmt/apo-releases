@@ -1,9 +1,9 @@
 {
- "version": "8.4.3",
- "package": "https://raw.githubusercontent.com/gswagatrmt/apo-releases/main/zips/auto-performance-optimizer-v8.4.3.zip",
- "sha256": "ca06e6d2ab9b7a482f2e1dd4e3cb25379b54b7ffa81b5ac90347b7d0712604e2",
+ "version": "8.4.4",
+ "package": "https://raw.githubusercontent.com/gswagatrmt/apo-releases/main/zips/auto-performance-optimizer-v8.4.4.zip",
+ "sha256": "92bd858a70689b1dd34f35d8e7dd1fe9961a4739b1e050d2a99f237cc463e48f",
  "requires": "5.8",
  "requires_php": "7.2",
- "published": "2026-12-23",
- "changelog": "<h4>Version 8.4.3</h4><h4>Improved</h4><ul><li><strong>Faster first paint on large pages (Lab):</strong> on some large Elementor pages the above-the-fold styles were prepared but then refused for their size, because they repeated styles already placed in the page. They are now prepared without that copy, so the theme's stylesheets no longer hold back the first paint. Pages that were already optimized do not change. New setting: \"Critical CSS on large pages\".</li></ul>"
+ "published": "2026-12-24",
+ "changelog": "<h4>Version 8.4.4</h4><h4>Improved</h4><ul><li><strong>Faster, steadier large pages in Full, Auto and Maximum:</strong> the \"Critical CSS on large pages\" setting from 8.4.3 is now part of these modes. Re-apply your mode to switch it on.</li><li><strong>More ad and email clicks served from the page cache:</strong> links with click ids from Google Ads, TikTok, Klaviyo, Mailchimp, HubSpot, Pinterest, LinkedIn and Matomo now get the cached page instead of a slower fresh one.</li><li><strong>The Scan tab is always in the menu</strong>, in Simple view too.</li></ul>"
 }
