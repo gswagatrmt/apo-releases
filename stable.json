@@ -1,9 +1,9 @@
 {
- "version": "8.1.1",
- "package": "https://raw.githubusercontent.com/gswagatrmt/apo-releases/main/zips/auto-performance-optimizer-v8.1.1.zip",
- "sha256": "5ca6eaf24d6a401258862d4619353a89f2e9f2dae071b384e564998894dd9a03",
+ "version": "8.4.6",
+ "package": "https://raw.githubusercontent.com/gswagatrmt/apo-releases/main/zips/auto-performance-optimizer-v8.4.6.zip",
+ "sha256": "30a21591b90a8f09a64b9eb4269820de1edb9c0eebc61ed41d3329b8c2fded91",
  "requires": "5.8",
  "requires_php": "7.2",
- "published": "2026-11-22",
- "changelog": "<h4>Version 8.1.1</h4><h4>Fixed</h4><ul><li>The check of a main image learned on an earlier visit now also reads the page's own stylesheets, so an image used only as a section background in a stylesheet is checked too. A main image learned far down the page is discarded and measured again.</li></ul>"
+ "published": "2026-12-25",
+ "changelog": "<h4>Version 8.4.6</h4><h4>Improved</h4><ul><li><strong>The main-image improvements of 8.4.5 are now part of Full, Auto and Maximum:</strong> images at the top of a page are not lazy-loaded until the largest element is measured, and a page with different main images on phones and desktops gets the compressed file for both. Re-apply your mode to switch it on.</li><li><strong>Old image files are removed automatically:</strong> main-image files that were replaced by a sharper copy are deleted once no saved page can still need them: after 8 days where late requests can be forwarded to the new file, after 200 days on hosts that do not allow that. Your original images are never touched.</li></ul>"
 }
