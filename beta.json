@@ -1,9 +1,9 @@
 {
- "version": "8.4.4",
- "package": "https://raw.githubusercontent.com/gswagatrmt/apo-releases/main/zips/auto-performance-optimizer-v8.4.4.zip",
- "sha256": "92bd858a70689b1dd34f35d8e7dd1fe9961a4739b1e050d2a99f237cc463e48f",
+ "version": "8.4.5",
+ "package": "https://raw.githubusercontent.com/gswagatrmt/apo-releases/main/zips/auto-performance-optimizer-v8.4.5.zip",
+ "sha256": "46b39370d590b013b0f1a3d7e9b0d5a1901c88f35cee8555c62dec934c1bd55e",
  "requires": "5.8",
  "requires_php": "7.2",
- "published": "2026-12-24",
- "changelog": "<h4>Version 8.4.4</h4><h4>Improved</h4><ul><li><strong>Faster, steadier large pages in Full, Auto and Maximum:</strong> the \"Critical CSS on large pages\" setting from 8.4.3 is now part of these modes. Re-apply your mode to switch it on.</li><li><strong>More ad and email clicks served from the page cache:</strong> links with click ids from Google Ads, TikTok, Klaviyo, Mailchimp, HubSpot, Pinterest, LinkedIn and Matomo now get the cached page instead of a slower fresh one.</li><li><strong>The Scan tab is always in the menu</strong>, in Simple view too.</li></ul>"
+ "published": "2026-12-25",
+ "changelog": "<h4>Version 8.4.5</h4><h4>Improved</h4><ul><li><strong>A faster main image on pages that are not measured yet (Lab mode):</strong> until a visitor's browser has reported the largest element, up to two large images at the top of the content are no longer lazy-loaded.</li><li><strong>Sharper main image on desktops:</strong> the compressed background image for desktops keeps its full width (up to 1920 px) and at least 90% of its fine detail, checked with the same method as \"Recompress originals\". When no smaller file is sharp enough, the original is used. Each image is rebuilt once after the update.</li><li><strong>Small image files for both devices (Lab mode):</strong> a page with a different main image on phones and on desktops now gets the compressed file for both.</li></ul><h4>Fixed</h4><ul><li><strong>A clear update message:</strong> when the signature file of an update cannot be downloaded, the plugin tries again and then says so, instead of reporting a wrong signature. Unsigned packages are still refused.</li></ul>"
 }
