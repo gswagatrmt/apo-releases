@@ -1,9 +1,9 @@
 {
- "version": "8.4.7",
- "package": "https://raw.githubusercontent.com/gswagatrmt/apo-releases/main/zips/auto-performance-optimizer-v8.4.7.zip",
- "sha256": "28214ffd421efbeb1c514d6fd43306fd8fa8c619cb480d0eb094b49ab018d6ac",
+ "version": "8.5.0",
+ "package": "https://raw.githubusercontent.com/gswagatrmt/apo-releases/main/zips/auto-performance-optimizer-v8.5.0.zip",
+ "sha256": "434438aa0d3f8fb0c739950b09124f452bdae12ce7a85ef4f7c085f917f4f586",
  "requires": "5.8",
  "requires_php": "7.2",
  "published": "2026-12-25",
- "changelog": "<h4>Version 8.4.7</h4><h4>Fixed</h4><ul><li><strong>Content no longer jumps on pages with a very large menu:</strong> a contact form or another block near the top could move slightly when its styles arrived, because the menu alone filled the part of the page that gets early layout rules. That part now always continues past the end of the site header. Pages with a normal-size header do not change.</li></ul>"
+ "changelog": "<h4>Version 8.5.0</h4><h4>New</h4><ul><li><strong>Layout jumps repair themselves (Lab mode):</strong> when two visits report the same jump while a page loads, the plugin loads the layout styles of the moved blocks early on that page, checks the result with the next visits, and undoes the repair if it does not help. No setting per page is needed. Jumps caused by ads, chat widgets or scripts cannot be repaired this way.</li></ul><h4>Fixed</h4><ul><li><strong>Cloudflare gets the improved page:</strong> with a Cloudflare token saved on the Cache tab, a page that was just measured by a visitor is now also cleared at Cloudflare, so the improved copy reaches visitors sooner.</li></ul>"
 }
