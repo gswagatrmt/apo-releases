@@ -1,9 +1,9 @@
 {
- "version": "8.5.0",
- "package": "https://raw.githubusercontent.com/gswagatrmt/apo-releases/main/zips/auto-performance-optimizer-v8.5.0.zip",
- "sha256": "434438aa0d3f8fb0c739950b09124f452bdae12ce7a85ef4f7c085f917f4f586",
+ "version": "8.5.1",
+ "package": "https://raw.githubusercontent.com/gswagatrmt/apo-releases/main/zips/auto-performance-optimizer-v8.5.1.zip",
+ "sha256": "61608763b1812ef8da0fe8f21dcedc9f81914a0c87cc4acbf5d4f46c39d62249",
  "requires": "5.8",
  "requires_php": "7.2",
- "published": "2026-12-25",
- "changelog": "<h4>Version 8.5.0</h4><h4>New</h4><ul><li><strong>Layout jumps repair themselves (Lab mode):</strong> when two visits report the same jump while a page loads, the plugin loads the layout styles of the moved blocks early on that page, checks the result with the next visits, and undoes the repair if it does not help. No setting per page is needed. Jumps caused by ads, chat widgets or scripts cannot be repaired this way.</li></ul><h4>Fixed</h4><ul><li><strong>Cloudflare gets the improved page:</strong> with a Cloudflare token saved on the Cache tab, a page that was just measured by a visitor is now also cleared at Cloudflare, so the improved copy reaches visitors sooner.</li></ul>"
+ "published": "2026-12-29",
+ "changelog": "<h4>Version 8.5.1</h4><h4>Fixed</h4><ul><li><strong>Layout repairs are checked (Lab mode):</strong> a page whose layout jump was repaired is now marked, so the plugin can confirm the repair with the next visits, add to it, or undo it when it does not help.</li></ul>"
 }
