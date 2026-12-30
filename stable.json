@@ -1,9 +1,9 @@
 {
- "version": "8.5.3",
- "package": "https://raw.githubusercontent.com/gswagatrmt/apo-releases/main/zips/auto-performance-optimizer-v8.5.3.zip",
- "sha256": "e0eedbeb56a1ab98c3fe425c2825eec2e1c0e065a1323bf549463ce233fe5ab0",
+ "version": "8.5.4",
+ "package": "https://raw.githubusercontent.com/gswagatrmt/apo-releases/main/zips/auto-performance-optimizer-v8.5.4.zip",
+ "sha256": "0d6ad8c64d9904e97f2eaa4d28220c5a81c4da0da822a89d3c55f82342a25d5b",
  "requires": "5.8",
  "requires_php": "7.2",
  "published": "2026-12-30",
- "changelog": "<h4>Version 8.5.3</h4><h4>Fixed</h4><ul><li><strong>Main image preload for phones and desktops:</strong> where one saved copy of a page serves both devices (for example behind Cloudflare), the copy now carries the learned main image of each device, also right after a cache clear.</li><li><strong>Both devices are measured:</strong> a page keeps measuring its main image until phones and desktops are both learned.</li><li><strong>Wrong main image dropped:</strong> an image far below the first screen that was learned by mistake is no longer preloaded, and is only used again when a visit measured it on the first screen.</li></ul>"
+ "changelog": "<h4>Version 8.5.4</h4><h4>Improved</h4><ul><li><strong>Learned main images are checked again:</strong> a page measures its main image again when the last measurement is more than 14 days old, or when the image is no longer on the page. The preload stays in place meanwhile.</li></ul><h4>Fixed</h4><ul><li><strong>Images far below the first screen are no longer preloaded:</strong> such an image is only used when recent visits measured it on the first screen, and hidden elements no longer count as being at the top of the page.</li></ul>"
 }
